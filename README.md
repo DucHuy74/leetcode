@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/DucHuy74/leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1732-find-the-highest-altitude](https://github.com/DucHuy74/leetcode/tree/master/1732-find-the-highest-altitude) |
 | [1929-concatenation-of-array](https://github.com/DucHuy74/leetcode/tree/master/1929-concatenation-of-array) |
+| [2683-neighboring-bitwise-xor](https://github.com/DucHuy74/leetcode/tree/master/2683-neighboring-bitwise-xor) |
 ## Binary Search
 |  |
 | ------- |
@@ -281,4 +282,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/DucHuy74/leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Bit Manipulation
+|  |
+| ------- |
+| [2683-neighboring-bitwise-xor](https://github.com/DucHuy74/leetcode/tree/master/2683-neighboring-bitwise-xor) |
 <!---LeetCode Topics End-->
